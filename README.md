@@ -1,6 +1,6 @@
 <!-- THOUGHT_START -->
 
-## 💡 Technical Thought of the Day
+## ðŸ’¡ Technical Thought of the Day
 
 Strive to build high-quality, end-to-end solutions that solve real problems for real users.
 
@@ -8,10 +8,10 @@ Strive to build high-quality, end-to-end solutions that solve real problems for 
 
 <!-- THOUGHT_END -->
 
-﻿<div align="center">
+ï»¿<div align="center">
 
-# 🌟 PIYUSH GANGWAR 🌟  
-### **Full-Stack Software Engineer · AI Systems Builder · Algorithmic Problem Solver**
+# ðŸŒŸ PIYUSH GANGWAR ðŸŒŸ  
+### **Full-Stack Software Engineer Â· AI Systems Builder Â· Algorithmic Problem Solver**
 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&height=260&section=header&text=Piyush%20Gangwar&fontSize=56&fontAlignY=35&color=gradient&customColorList=6,11,20&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Software%20Engineer%20%7C%20AI%20Systems%20Architect%20%7C%20B.Tech%20IT%20%2727&descAlignY=60&descSize=19"
@@ -27,23 +27,23 @@ Strive to build high-quality, end-to-end solutions that solve real problems for 
   />
 </p>
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-piyush07.me-FF6B35?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://piyush07.me)
-[![SaaS Studio](https://img.shields.io/badge/🚀_SAAS_STUDIO-developer.piyush07.me-00D9FF?style=for-the-badge&logoColor=black&labelColor=0D1117)](https://developer.piyush07.me)
-[![LinkedIn](https://img.shields.io/badge/💼_LINKEDIN-piyush070-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/piyush070/)
-[![LeetCode](https://img.shields.io/badge/🏆_LEETCODE-piyush0--7-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117)](https://leetcode.com/piyush0-7)
-[![Email](https://img.shields.io/badge/📧_EMAIL_ME-gangwarpiyush1247-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:gangwarpiyush1247@gmail.com)
+[![Portfolio](https://img.shields.io/badge/ðŸŒ_PORTFOLIO-piyushgangwar.in-FF6B35?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://piyushgangwar.in)
+[![SaaS Studio](https://img.shields.io/badge/ðŸš€_SAAS_STUDIO-developer.piyushgangwar.in-00D9FF?style=for-the-badge&logoColor=black&labelColor=0D1117)](https://developer.piyushgangwar.in)
+[![LinkedIn](https://img.shields.io/badge/ðŸ’¼_LINKEDIN-piyush070-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/piyush070/)
+[![LeetCode](https://img.shields.io/badge/ðŸ†_LEETCODE-piyush0--7-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0D1117)](https://leetcode.com/piyush0-7)
+[![Email](https://img.shields.io/badge/ðŸ“§_EMAIL_ME-gangwarpiyush1247-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:gangwarpiyush1247@gmail.com)
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=PIYUSH0-7&label=PROFILE+VIEWS&color=00D9FF&style=flat-square" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/PIYUSH0-7?label=FOLLOWERS&style=flat-square&color=00D9FF" alt="Followers"/>
-<img src="https://img.shields.io/badge/STATUS-🔥_READY_FOR_SDE_ROLES-brightgreen?style=flat-square" alt="Status"/>
+<img src="https://img.shields.io/badge/STATUS-ðŸ”¥_READY_FOR_SDE_ROLES-brightgreen?style=flat-square" alt="Status"/>
 
 </div>
 
 ---
 
-## 💎 THE IMPACT I BRING (CORE STRENGTHS)
+## ðŸ’Ž THE IMPACT I BRING (CORE STRENGTHS)
 
 <div align="center">
 
@@ -84,7 +84,7 @@ Strive to build high-quality, end-to-end solutions that solve real problems for 
 
 ---
 
-## 🎯 WHO AM I? THE DEVELOPER FOR YOUR TEAM
+## ðŸŽ¯ WHO AM I? THE DEVELOPER FOR YOUR TEAM
 
 <img align="right" alt="Coding Animation" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
@@ -93,7 +93,7 @@ class EliteDeveloper {
     private profile = {
         name: "Piyush Gangwar",
         role: "Full-Stack Software Engineer & AI Systems Builder",
-        location: "Ghaziabad / Delhi NCR, India 🇮🇳",
+        location: "Ghaziabad / Delhi NCR, India ðŸ‡®ðŸ‡³",
         education: {
             degree: "B.Tech in Information Technology",
             gradYear: "2027",
@@ -119,16 +119,16 @@ class EliteDeveloper {
     };
 
     public availability = {
-        summerInternships: "Summer 2026 ✅",
-        fullTimeRoles: "July 2027 Grad ✅",
+        summerInternships: "Summer 2026 âœ…",
+        fullTimeRoles: "July 2027 Grad âœ…",
         workModes: ["Remote", "Hybrid", "On-site", "Relocation Flexible"]
     };
 
     public getHireVerdict(): string {
         return `
-        🚀 Day-1 Production Contributor
-        ⚡ Zero learning curve on modern Next.js / FastAPI / MERN stacks
-        💡 Strong algorithmic foundations with mathematical proofs
+        ðŸš€ Day-1 Production Contributor
+        âš¡ Zero learning curve on modern Next.js / FastAPI / MERN stacks
+        ðŸ’¡ Strong algorithmic foundations with mathematical proofs
         `;
     }
 }
@@ -139,35 +139,35 @@ console.log(piyush.getHireVerdict());
 
 ---
 
-## 🏛️ PRODUCTION SYSTEMS & CURATED MONOREPOS
+## ðŸ›ï¸ PRODUCTION SYSTEMS & CURATED MONOREPOS
 
 <div align="center">
 
 ```text
 PIYUSH0-7 Curated GitHub Architecture
-├── 🌟 developer.piyush07.me      ── Digital Product Studio & SaaS Engineering Portal
-├── 🎓 academic-management-system ── Multi-tenant Academic OS & AI Intelligence Platform
-├── 📦 software-projects-suite    ── Production Monorepo: 7 Full-Stack & AI Applications
-├── 📚 engineering-mastery-tracks ── Curriculum Monorepo: 7-Track Full-Stack & DSA Mastery
-├── 🌐 piyush07-portfolio         ── Interactive Personal Engineering Portfolio
-└── 💡 leetcode-dsa-practice      ── Curated LeetCode Solutions with Mathematical Proofs
+â”œâ”€â”€ ðŸŒŸ developer.piyushgangwar.in      â”€â”€ Digital Product Studio & SaaS Engineering Portal
+â”œâ”€â”€ ðŸŽ“ academic-management-system â”€â”€ Multi-tenant Academic OS & AI Intelligence Platform
+â”œâ”€â”€ ðŸ“¦ software-projects-suite    â”€â”€ Production Monorepo: 7 Full-Stack & AI Applications
+â”œâ”€â”€ ðŸ“š engineering-mastery-tracks â”€â”€ Curriculum Monorepo: 7-Track Full-Stack & DSA Mastery
+â”œâ”€â”€ ðŸŒ piyush07-portfolio         â”€â”€ Interactive Personal Engineering Portfolio
+â””â”€â”€ ðŸ’¡ leetcode-dsa-practice      â”€â”€ Curated LeetCode Solutions with Mathematical Proofs
 ```
 
 </div>
 
 <table width="100%">
 <tr>
-  <th width="28%">🌟 Repository</th>
-  <th width="44%">📋 Architecture & Engineering Focus</th>
-  <th width="16%">🛠️ Tech Stack</th>
-  <th width="12%">🔗 Demo</th>
+  <th width="28%">ðŸŒŸ Repository</th>
+  <th width="44%">ðŸ“‹ Architecture & Engineering Focus</th>
+  <th width="16%">ðŸ› ï¸ Tech Stack</th>
+  <th width="12%">ðŸ”— Demo</th>
 </tr>
 
 <tr>
-  <td><a href="https://developer.piyush07.me"><b>developer.piyush07.me</b></a></td>
+  <td><a href="https://developer.piyushgangwar.in"><b>developer.piyushgangwar.in</b></a></td>
   <td><b>Digital Product Studio & SaaS Portal:</b> Production showcase for proprietary SaaS architectures, design systems, and client software solutions.</td>
   <td><code>TypeScript</code> <code>React 19</code> <code>Vite</code> <code>Tailwind</code></td>
-  <td><a href="https://developer.piyush07.me"><b>Live Portal</b></a></td>
+  <td><a href="https://developer.piyushgangwar.in"><b>Live Portal</b></a></td>
 </tr>
 
 <tr>
@@ -192,10 +192,10 @@ PIYUSH0-7 Curated GitHub Architecture
 </tr>
 
 <tr>
-  <td><a href="https://piyush07.me"><b>piyush07-portfolio</b></a></td>
+  <td><a href="https://piyushgangwar.in"><b>piyush07-portfolio</b></a></td>
   <td><b>Personal Engineering Hub:</b> Interactive developer portfolio with dynamic project showcases, smooth animations, and optimized asset delivery.</td>
   <td><code>TypeScript</code> <code>HTML5</code> <code>CSS3</code> <code>Vite</code></td>
-  <td><a href="https://piyush07.me"><b>Live Demo</b></a></td>
+  <td><a href="https://piyushgangwar.in"><b>Live Demo</b></a></td>
 </tr>
 
 <tr>
@@ -208,16 +208,16 @@ PIYUSH0-7 Curated GitHub Architecture
 </table>
 
 <div align="center">
-  <sub>📂 Direct link to all repositories: <a href="https://github.com/PIYUSH0-7?tab=repositories"><b>github.com/PIYUSH0-7?tab=repositories</b></a></sub>
+  <sub>ðŸ“‚ Direct link to all repositories: <a href="https://github.com/PIYUSH0-7?tab=repositories"><b>github.com/PIYUSH0-7?tab=repositories</b></a></sub>
 </div>
 
 ---
 
-## 🛠️ MY TECHNICAL ARSENAL - BATTLE TESTED
+## ðŸ› ï¸ MY TECHNICAL ARSENAL - BATTLE TESTED
 
 <div align="center">
 
-### **💻 Core Languages**
+### **ðŸ’» Core Languages**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python_3-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -226,7 +226,7 @@ PIYUSH0-7 Curated GitHub Architecture
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### **🎨 Frontend & Mobile Mastery**
+### **ðŸŽ¨ Frontend & Mobile Mastery**
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -234,24 +234,24 @@ PIYUSH0-7 Curated GitHub Architecture
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white)
 
-### **⚙️ Backend & API Engineering**
+### **âš™ï¸ Backend & API Engineering**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### **🗄️ Database & Cloud Persistence**
+### **ðŸ—„ï¸ Database & Cloud Persistence**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### **🤖 AI & LLM Systems**
+### **ðŸ¤– AI & LLM Systems**
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
 
-### **☁️ Cloud & DevOps Architecture**
+### **â˜ï¸ Cloud & DevOps Architecture**
 ![Monorepo Architecture](https://img.shields.io/badge/Monorepo_Strategy-000000?style=for-the-badge&logo=turborepo&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -262,7 +262,7 @@ PIYUSH0-7 Curated GitHub Architecture
 
 ---
 
-## 🏛️ SYSTEM DESIGN & ARCHITECTURE PILLARS
+## ðŸ›ï¸ SYSTEM DESIGN & ARCHITECTURE PILLARS
 
 <div align="center">
 
@@ -270,7 +270,7 @@ PIYUSH0-7 Curated GitHub Architecture
 <tr>
 <td width="33%" valign="top">
 
-### 🧩 **Enterprise Monorepos**
+### ðŸ§© **Enterprise Monorepos**
 - Domain-driven modular architectures
 - Shared TypeScript types & UI packages
 - Isolated dependency trees
@@ -279,7 +279,7 @@ PIYUSH0-7 Curated GitHub Architecture
 </td>
 <td width="33%" valign="top">
 
-### ⚡ **High-Throughput APIs**
+### âš¡ **High-Throughput APIs**
 - Asynchronous FastAPI & Express services
 - PostgreSQL indexing & connection pooling
 - Structured REST & GraphQL endpoints
@@ -288,7 +288,7 @@ PIYUSH0-7 Curated GitHub Architecture
 </td>
 <td width="33%" valign="top">
 
-### 🤖 **Agentic AI & Vector RAG**
+### ðŸ¤– **Agentic AI & Vector RAG**
 - Google Gemini API function calling
 - Chunking, embeddings & vector retrieval
 - Autonomous agent tool orchestration
@@ -302,7 +302,7 @@ PIYUSH0-7 Curated GitHub Architecture
 
 ---
 
-## 🐍 AUTOMATED CONTRIBUTION GRAPH (SNAKE ANIMATION)
+## ðŸ AUTOMATED CONTRIBUTION GRAPH (SNAKE ANIMATION)
 
 <div align="center">
   <picture>
@@ -311,12 +311,12 @@ PIYUSH0-7 Curated GitHub Architecture
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/PIYUSH0-7/PIYUSH0-7/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
   <br/>
-  <sub><i>🔄 Auto-generated every 6 hours via GitHub Actions workflow</i></sub>
+  <sub><i>ðŸ”„ Auto-generated every 6 hours via GitHub Actions workflow</i></sub>
 </div>
 
 ---
 
-## 📊 LIVE CODING ANALYTICS & REPOSITORY METRICS
+## ðŸ“Š LIVE CODING ANALYTICS & REPOSITORY METRICS
 
 <div align="center">
 
@@ -324,7 +324,7 @@ PIYUSH0-7 Curated GitHub Architecture
 <tr>
 <td width="50%" align="center">
 
-### 🏆 **Live LeetCode Performance**
+### ðŸ† **Live LeetCode Performance**
 <a href="https://leetcode.com/piyush0-7">
   <img src="https://leetcard.jacoblin.cool/piyush0-7?theme=dark&font=Fira+Code" alt="LeetCode Stats" width="100%"/>
 </a>
@@ -332,7 +332,7 @@ PIYUSH0-7 Curated GitHub Architecture
 </td>
 <td width="50%" align="center">
 
-### 💻 **Language Breakdown**
+### ðŸ’» **Language Breakdown**
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PIYUSH0-7&theme=tokyonight" alt="Repos per Language" width="100%"/>
 
 </td>
@@ -343,7 +343,7 @@ PIYUSH0-7 Curated GitHub Architecture
 
 ---
 
-## 🎯 WHY RECRUITERS CHOOSE ME - THE FRESHER ADVANTAGE
+## ðŸŽ¯ WHY RECRUITERS CHOOSE ME - THE FRESHER ADVANTAGE
 
 <div align="center">
 
@@ -351,49 +351,49 @@ PIYUSH0-7 Curated GitHub Architecture
 <tr>
 <td align="center" width="25%">
 
-### 💪 **TECHNICAL AGILITY**
+### ðŸ’ª **TECHNICAL AGILITY**
 ```
-✅ Modern Next.js 15 & React 19
-✅ High-performance FastAPI
-✅ Enterprise Monorepo Strategy
-✅ Strict TypeScript Typing
-✅ PostgreSQL & MongoDB Design
-```
-
-</td>
-<td align="center" width="25%">
-
-### 🚀 **FAST EXECUTOR**
-```
-✅ 0 to Production Deployments
-✅ Vercel & Cloud Edge Workflows
-✅ Clean Component Modularity
-✅ End-to-End Type Safety
-✅ Thorough Documentation Culture
+âœ… Modern Next.js 15 & React 19
+âœ… High-performance FastAPI
+âœ… Enterprise Monorepo Strategy
+âœ… Strict TypeScript Typing
+âœ… PostgreSQL & MongoDB Design
 ```
 
 </td>
 <td align="center" width="25%">
 
-### 🧠 **PROBLEM SOLVER**
+### ðŸš€ **FAST EXECUTOR**
 ```
-✅ Algorithmic Rigor in Python
-✅ Asymptotic Complexity Audits
-✅ Mathematical Proof Mindset
-✅ Debug & Performance Optimization
-✅ Scalable Data Structures
+âœ… 0 to Production Deployments
+âœ… Vercel & Cloud Edge Workflows
+âœ… Clean Component Modularity
+âœ… End-to-End Type Safety
+âœ… Thorough Documentation Culture
 ```
 
 </td>
 <td align="center" width="25%">
 
-### 🤝 **TEAM PLAYER**
+### ðŸ§  **PROBLEM SOLVER**
 ```
-✅ Clear Technical Communication
-✅ High Coachability & Humility
-✅ Passion for System Architecture
-✅ Collaborative Git Workflows
-✅ Hunger for Continuous Growth
+âœ… Algorithmic Rigor in Python
+âœ… Asymptotic Complexity Audits
+âœ… Mathematical Proof Mindset
+âœ… Debug & Performance Optimization
+âœ… Scalable Data Structures
+```
+
+</td>
+<td align="center" width="25%">
+
+### ðŸ¤ **TEAM PLAYER**
+```
+âœ… Clear Technical Communication
+âœ… High Coachability & Humility
+âœ… Passion for System Architecture
+âœ… Collaborative Git Workflows
+âœ… Hunger for Continuous Growth
 ```
 
 </td>
@@ -404,22 +404,22 @@ PIYUSH0-7 Curated GitHub Architecture
 
 ---
 
-## 📋 OPPORTUNITY READINESS MATRIX
+## ðŸ“‹ OPPORTUNITY READINESS MATRIX
 
 <div align="center">
 
 | Opportunity Type | Availability | Timeline | Work Modes |
 |:----------------|:-------------|:---------|:-----------|
-| **🎯 Full-Time SDE Roles** | ✅ READY | July 2027 Grad | Remote / Hybrid / On-site / Relocation |
-| **☀️ Summer Internships** | ✅ OPEN | Summer 2026 | Full-Stack, Backend, AI Engineering |
-| **💼 SaaS Product Engineering** | ✅ AVAILABLE | Immediate | Architecture & Feature Delivery |
-| **🤝 Open Source Contributions** | ✅ ACTIVE | Ongoing | Modern Web & Developer Tooling |
+| **ðŸŽ¯ Full-Time SDE Roles** | âœ… READY | July 2027 Grad | Remote / Hybrid / On-site / Relocation |
+| **â˜€ï¸ Summer Internships** | âœ… OPEN | Summer 2026 | Full-Stack, Backend, AI Engineering |
+| **ðŸ’¼ SaaS Product Engineering** | âœ… AVAILABLE | Immediate | Architecture & Feature Delivery |
+| **ðŸ¤ Open Source Contributions** | âœ… ACTIVE | Ongoing | Modern Web & Developer Tooling |
 
 </div>
 
 ---
 
-## 🔥 THE PIYUSH GUARANTEE
+## ðŸ”¥ THE PIYUSH GUARANTEE
 
 <div align="center">
 
@@ -432,19 +432,19 @@ PIYUSH0-7 Curated GitHub Architecture
 ```javascript
 const guarantees = {
   technical: {
-    cleanCode: "✅ Production-ready always",
-    bestPractices: "✅ Industry standards & SOLID",
-    typeSafety: "✅ 100% Strict TypeScript",
-    documentation: "✅ Crystal clear docs & schemas",
-    performance: "✅ Optimized queries & bundles"
+    cleanCode: "âœ… Production-ready always",
+    bestPractices: "âœ… Industry standards & SOLID",
+    typeSafety: "âœ… 100% Strict TypeScript",
+    documentation: "âœ… Crystal clear docs & schemas",
+    performance: "âœ… Optimized queries & bundles"
   },
   
   delivery: {
-    onTime: "✅ High velocity & deadline driven",
-    quality: "✅ Zero compromises on reliability",
-    communication: "✅ Proactive & transparent updates",
-    ownership: "✅ Full end-to-end accountability",
-    scalability: "✅ Future-proof modular architecture"
+    onTime: "âœ… High velocity & deadline driven",
+    quality: "âœ… Zero compromises on reliability",
+    communication: "âœ… Proactive & transparent updates",
+    ownership: "âœ… Full end-to-end accountability",
+    scalability: "âœ… Future-proof modular architecture"
   }
 };
 ```
@@ -479,39 +479,39 @@ const workEthic = {
 
 ---
 
-## 📞 LET'S CONNECT - I'M JUST ONE CLICK AWAY!
+## ðŸ“ž LET'S CONNECT - I'M JUST ONE CLICK AWAY!
 
 <div align="center">
 
-### 🎯 **READY TO DISCUSS HOW I CAN ADD VALUE TO YOUR TEAM**
+### ðŸŽ¯ **READY TO DISCUSS HOW I CAN ADD VALUE TO YOUR TEAM**
 
 <br/>
 
 <a href="mailto:gangwarpiyush1247@gmail.com">
-  <img src="https://img.shields.io/badge/📧_EMAIL_ME-gangwarpiyush1247-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/>
+  <img src="https://img.shields.io/badge/ðŸ“§_EMAIL_ME-gangwarpiyush1247-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/>
 </a>
 <a href="https://www.linkedin.com/in/piyush070/">
-  <img src="https://img.shields.io/badge/💼_CONNECT_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/ðŸ’¼_CONNECT_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/>
 </a>
-<a href="https://piyush07.me">
-  <img src="https://img.shields.io/badge/🌐_VIEW_PORTFOLIO-FF6B35?style=for-the-badge&logoColor=white&labelColor=0D1117" alt="Portfolio"/>
+<a href="https://piyushgangwar.in">
+  <img src="https://img.shields.io/badge/ðŸŒ_VIEW_PORTFOLIO-FF6B35?style=for-the-badge&logoColor=white&labelColor=0D1117" alt="Portfolio"/>
 </a>
-<a href="https://developer.piyush07.me">
-  <img src="https://img.shields.io/badge/🚀_SAAS_STUDIO-00D9FF?style=for-the-badge&logoColor=black&labelColor=0D1117" alt="Studio"/>
+<a href="https://developer.piyushgangwar.in">
+  <img src="https://img.shields.io/badge/ðŸš€_SAAS_STUDIO-00D9FF?style=for-the-badge&logoColor=black&labelColor=0D1117" alt="Studio"/>
 </a>
 
 <br/><br/>
 
-[![Schedule Call](https://img.shields.io/badge/📞_SCHEDULE_INTERVIEW_CALL-4CAF50?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://calendly.com/piyush-07)
-[![View Projects](https://img.shields.io/badge/🚀_VIEW_ALL_REPOSITORIES-9C27B0?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://github.com/PIYUSH0-7?tab=repositories)
+[![Schedule Call](https://img.shields.io/badge/ðŸ“ž_SCHEDULE_INTERVIEW_CALL-4CAF50?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://calendly.com/piyush-07)
+[![View Projects](https://img.shields.io/badge/ðŸš€_VIEW_ALL_REPOSITORIES-9C27B0?style=for-the-badge&logoColor=white&labelColor=0D1117)](https://github.com/PIYUSH0-7?tab=repositories)
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=footer" width="100%" />
 
-<h1>🌟 LET'S BUILD SOMETHING EXTRAORDINARY TOGETHER! 🌟</h1>
+<h1>ðŸŒŸ LET'S BUILD SOMETHING EXTRAORDINARY TOGETHER! ðŸŒŸ</h1>
 
-### 💼 **OPEN FOR OPPORTUNITIES | 🎯 READY TO INTERVIEW | ⚡ QUICK TO ONBOARD**
+### ðŸ’¼ **OPEN FOR OPPORTUNITIES | ðŸŽ¯ READY TO INTERVIEW | âš¡ QUICK TO ONBOARD**
 
 <br/>
 
@@ -519,13 +519,13 @@ const workEthic = {
 // One decision away from your best hire
 if (lookingForTopTalent && needsDrivenEngineer) {
     contactPiyush();
-    // You won't regret it! 🚀
+    // You won't regret it! ðŸš€
 }
 ```
 
 <br/>
 
-**🔥 THANK YOU FOR YOUR TIME - LOOKING FORWARD TO CONTRIBUTING TO YOUR SUCCESS! 🔥**
+**ðŸ”¥ THANK YOU FOR YOUR TIME - LOOKING FORWARD TO CONTRIBUTING TO YOUR SUCCESS! ðŸ”¥**
 
 <br/>
 
